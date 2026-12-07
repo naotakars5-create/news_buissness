@@ -1,0 +1,77 @@
+[
+  {
+    "id": "0cd0967ce92ac2f4",
+    "date": "2026-12-07",
+    "source_name": "PR TIMES",
+    "title": "AIデータセンターの「大量ストレージ更新」に初期投資ゼロで即応。日東ホルカム、物理破壊機「CrushBox」全品種の法人向けレンタルを12月10日より本格展開",
+    "url": "https://prtimes.jp/main/html/rd/p/000000028.000081578.html",
+    "published_at": "2026-12-07",
+    "summary": "[日東ホルカム株式会社] 株式会社日東ホルカム（本社：千葉県茂原市、代表取締役：唐鎌 益男）は、データセンターおよびITAD（IT資産適正処分）業界におけるサーバー・ストレージの大量更新需要に対応するため、記録メディア物理破壊装置...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 14,
+    "score_reason": "千葉:千葉,茂原,千葉県 / ビジネス:本社 / 提案:法人 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 2
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "ea1e4be739a97a6c",
+    "date": "2026-12-07",
+    "source_name": "PR TIMES",
+    "title": "Forbes JAPAN「シビック・リーダーシップ」を醸成するNPO50に選出されました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000062.000076698.html",
+    "published_at": "2026-12-07",
+    "summary": "[おりがみ] NPO法人おりがみ（所在地：千葉県習志野市津田沼七丁目11番10号、理事長：都築則彦）は、2026年11月25日発売のグローバルビジネス誌『Forbes JAPAN』2027年1月号の第2特集「『シビック・リーダーシップ』を醸成す...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 12,
+    "score_reason": "千葉:千葉,津田沼,習志野,千葉県 / 提案:法人 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 2
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "78e019f4dce5aafd",
+    "date": "2026-12-07",
+    "source_name": "PR TIMES",
+    "title": "逆光電子分光で初めて100 meVの壁を突破 ―高分解能LEIPS装置で非占有電子状態をより鮮明に観測―",
+    "url": "https://prtimes.jp/main/html/rd/p/000001285.000015177.html",
+    "published_at": "2026-12-07",
+    "summary": "[国立大学法人千葉大学] 千葉大学大学院工学研究院の吉田弘幸教授らの研究チームは、ユーリッヒ研究センターと共同で、低エネルギー逆光電子分光（LEIPS）（注１）のエネルギー分解能を飛躍的に向上させるため、162°静電型モノクロメー...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 12,
+    "score_reason": "千葉:千葉,千葉県 / 提案:法人 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 2
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  }
+]
