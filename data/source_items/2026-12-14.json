@@ -1,0 +1,102 @@
+[
+  {
+    "id": "a2628cfadf0a166d",
+    "date": "2026-12-14",
+    "source_name": "PR TIMES",
+    "title": "「Ploom」が年末の東西大型音楽フェスに協賛！特設喫煙ブース「Ploom LOUNGE」でフェスの高揚感が続く、格別の一服体験を提供",
+    "url": "https://prtimes.jp/main/html/rd/p/000000426.000031450.html",
+    "published_at": "2026-12-14",
+    "summary": "[JT] JTは、2026年12月26日（土）～12月31日（木）※に幕張メッセ（千葉市美浜区）で開催される日本最大の年越し音楽フェス「COUNTDOWN JAPAN 26/27」、及び12月26日（土）～12月28日（月）にインテックス大阪で開催...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 14,
+    "score_reason": "千葉:千葉,幕張,千葉県,幕張メッセ / 若手:フェス / 雑談:フェス / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 2,
+      "freshness": 5,
+      "smalltalk": 2,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "05e6bf44004081a7",
+    "date": "2026-12-14",
+    "source_name": "PR TIMES",
+    "title": "AnyFone JAPAN、「2026成田POPラン大会」において位置情報管理と無線機アプリを活用し大会運営を支援しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000007.000190808.html",
+    "published_at": "2026-12-14",
+    "summary": "[GSM Rentafone Pty Ltd. 日本支店] 20年以上に渡り国内外で通信サービスを提供し、累計170万人以上の利用者を有するグローバル企業GSM Rentafone Pty Ltd.日本支店（ブランド名：AnyFone JAPAN）は、法人向け通信デバイスレンタルサービスを通じて...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 14,
+    "score_reason": "千葉:千葉,成田,千葉県 / 提案:法人,企業 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 4
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "a5e4036f97684b84",
+    "date": "2026-12-14",
+    "source_name": "PR TIMES",
+    "title": "野田クリスタル開発の新作ゲーム『将棋2』賞金総額100万円！「第一回 将棋2 クリスタル杯」開催決定！オンライン予選は誰でも無料で参加可能",
+    "url": "https://prtimes.jp/main/html/rd/p/000005567.000029501.html",
+    "published_at": "2026-12-14",
+    "summary": "[吉本興業株式会社] マヂカルラブリー・野田クリスタルは、自身が開発した新作ゲーム『将棋2』（発売元：吉本興業株式会社）を使用したエキシビションイベント「第一回 将棋2 クリスタル杯」を2027年1月23日（土）に開催します。当日...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 12,
+    "score_reason": "千葉:千葉,野田,千葉県 / 雑談:イベント / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 2,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "054dbf402df5c575",
+    "date": "2026-12-14",
+    "source_name": "PR TIMES",
+    "title": "ファシロが「AI駆動CRM」で不動産仲介の本人確認・反社チェックを一元化",
+    "url": "https://prtimes.jp/main/html/rd/p/000000050.000113384.html",
+    "published_at": "2026-12-14",
+    "summary": "[株式会社Facilo] 株式会社Facilo（本社：東京都中央区、代表取締役CEO：市川 紘、以下「ファシロ」）は、AI共創エコシステム「Facilo」の「AI駆動CRM」において、不動産売買取引に必要な本人確認・反社チェックの依頼から進捗・結...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 12,
+    "score_reason": "千葉:千葉,市川,千葉県 / ビジネス:本社 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  }
+]
