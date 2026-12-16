@@ -1220,3 +1220,13 @@
 2026-12-15 15:33:45,797 [INFO] chiba_asakan.source_store: ネタを保存: 2026-12-16.json (3件)
 2026-12-15 15:33:45,797 [INFO] chiba_asakan.pipeline: 収集結果: 取得=3 除外=1 候補(>=20点)=0
 2026-12-15 15:33:45,797 [INFO] chiba_asakan.collect_news: === ネタ収集終了: 取得=3 候補=0 除外=1 ===
+2026-12-16 09:34:04,598 [INFO] chiba_asakan.collect_news: === ネタ収集開始: date=2026-12-16 ===
+2026-12-16 09:34:04,619 [INFO] chiba_asakan.sources.manager: ソース構築: 有効=4 / フィード設定済み=PR TIMES
+2026-12-16 09:34:05,706 [INFO] chiba_asakan.sources: PR TIMES: 1 件取得
+2026-12-16 09:34:05,706 [INFO] chiba_asakan.sources: 千葉県報道発表: 0 件取得
+2026-12-16 09:34:05,706 [INFO] chiba_asakan.sources: ちば観光・イベント: 0 件取得
+2026-12-16 09:34:05,706 [INFO] chiba_asakan.sources: 千葉の商業・経済: 0 件取得
+2026-12-16 09:34:05,706 [INFO] chiba_asakan.sources.manager: 巡回完了: 合計 1 件（重複除去後）
+2026-12-16 09:34:05,707 [INFO] chiba_asakan.source_store: ネタを保存: 2026-12-16.json (4件)
+2026-12-16 09:34:05,707 [INFO] chiba_asakan.pipeline: 収集結果: 取得=4 除外=1 候補(>=20点)=0
+2026-12-16 09:34:05,707 [INFO] chiba_asakan.collect_news: === ネタ収集終了: 取得=4 候補=0 除外=1 ===
