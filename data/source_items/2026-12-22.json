@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9dbfe6d55acc88be",
+    "date": "2026-12-22",
+    "source_name": "PR TIMES",
+    "title": "【参加無料】千葉県の経営者向け「セキュリティ・生成AIセミナー」を2027年1月に開催　野田・佐倉・木更津・成田の県内4つの商工会議所で",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000194904.html",
+    "published_at": "2026-12-22",
+    "summary": "[AIセールスパートナーズ株式会社] 中小企業のAI活用を支援するAIセールスパートナーズ株式会社(本社:千葉県成田市、代表取締役:高橋航世)は、2027年1月21日から29日にかけて、野田・佐倉・木更津・成田の4つの商工会議所で、千葉県内の中小企業・...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 16,
+    "score_reason": "千葉:千葉,成田,佐倉,木更津 / ビジネス:本社 / 提案:企業,中小企業 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 4
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "f44eddcb2da25844",
+    "date": "2026-12-22",
+    "source_name": "PR TIMES",
+    "title": "地上には人型ロボット、夜空には「PAC-MAN」！ レッドクリフ、船橋競馬場で開催する年末年始イベントの追加コンテンツを発表",
+    "url": "https://prtimes.jp/main/html/rd/p/000000204.000087924.html",
+    "published_at": "2026-12-22",
+    "summary": "[株式会社レッドクリフ] ドローンショーの企画・運営を手がける株式会社レッドクリフ（本社：東京都港区、代表取締役：佐々木 孔明、以下「レッドクリフ」）は、2026年12月31日（木）および2027年1月1日（金・祝）の2日間、船橋競馬場（...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 14,
+    "score_reason": "千葉:千葉,船橋,千葉県 / ビジネス:本社 / 雑談:イベント / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 2,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  }
+]
