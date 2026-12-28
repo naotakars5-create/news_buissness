@@ -1,0 +1,104 @@
+[
+  {
+    "id": "903bb24007b96728",
+    "date": "2026-12-28",
+    "source_name": "PR TIMES",
+    "title": "季節釜めし 花小梅が創業祭を開催。黒毛和牛とふぐの唐揚げを味わえる懐石が特別価格で",
+    "url": "https://prtimes.jp/main/html/rd/p/000000341.000079479.html",
+    "published_at": "2026-12-28",
+    "summary": "[株式会社梅の花グループ] 株式会社 梅の花サービス（本社：福岡県久留米市、代表取締役：野田安秀）が運営する「季節釜めし 花小梅」にて、2027年1月6日から2月28日まで、公式アプリ「うめのあぷり」会員限定の創業祭を開催いたします。 ...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 19,
+    "score_reason": "千葉:千葉,野田,千葉県 / ビジネス:本社 / 若手:限定 / 雑談:祭,限定,季節 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 2,
+      "freshness": 5,
+      "smalltalk": 5,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "7b8f50f312f448e9",
+    "date": "2026-12-28",
+    "source_name": "PR TIMES",
+    "title": "「こたつ屋台フェス」この冬は5会場で開催　浅草・藤沢・千葉・甲府・宇都宮に屋外のこたつが並ぶ",
+    "url": "https://prtimes.jp/main/html/rd/p/000000018.000096196.html",
+    "published_at": "2026-12-28",
+    "summary": "[Pavilitas株式会社] 屋外のこたつに入って、屋台のごはんを食べる「こたつ屋台フェス」。この冬は、浅草・藤沢・千葉・甲府・宇都宮の5会場で開催します。2026年2月～3月の4会場から、1つ増えました。 2013年の調査で「家にこたつが...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 14,
+    "score_reason": "千葉:千葉,千葉県 / 若手:フェス / 雑談:フェス / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 2,
+      "freshness": 5,
+      "smalltalk": 2,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "f24e6c364da8a96b",
+    "date": "2026-12-28",
+    "source_name": "PR TIMES",
+    "title": "【2026年 情報漏洩・サイバー被害 公表事例調査】情報漏えい371件の3件に1件は「委託先・外部サービス」から、2つのサービスで60件の被害公表が連鎖",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000100393.html",
+    "published_at": "2026-12-27",
+    "summary": "[セキュアオンライン] 株式会社セキュアオンライン（本社：千葉県柏市）が運営するセキュリティ専門メディア「サイバーセキュリティ.com」は、2026年に公表された情報漏えい・サイバー被害371件を記事の本文から分類し直した「情報漏え...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 11,
+    "score_reason": "千葉:千葉,柏,千葉県 / ビジネス:本社 / 新しさ:4/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 4,
+      "smalltalk": 0,
+      "proposal": 0
+    },
+    "excluded": true,
+    "exclude_reason": "行政調達・補助/公募/入札系のため除外: 委託先",
+    "exclude_matched": [
+      "委託先"
+    ],
+    "used_in_draft": false
+  },
+  {
+    "id": "9203ad8fdb86e8bc",
+    "date": "2026-12-28",
+    "source_name": "PR TIMES",
+    "title": "2026-27のレモンが販売中長雨が実りを呼んだ「松戸のレモン」～収穫開始から10年、鵜殿シトラスファームの挑戦～",
+    "url": "https://prtimes.jp/main/html/rd/p/000000643.000015010.html",
+    "published_at": "2026-12-28",
+    "summary": "[松戸市] [画像1: https://prcdn.freetls.fastly.net/release_image/15010/643/15010-643-fe9ad32919c287ae500ed3a50c4cc97f-760x746.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 10,
+    "score_reason": "千葉:千葉,松戸,千葉県 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  }
+]
