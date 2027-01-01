@@ -1,0 +1,102 @@
+[
+  {
+    "id": "9dd49c11d9f1199e",
+    "date": "2027-01-01",
+    "source_name": "PR TIMES",
+    "title": "老舗・船橋屋で好評の「オリーブ抹茶（※）」メニュー、2027年1月も販売継続",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000163878.html",
+    "published_at": "2027-01-01",
+    "summary": "[株式会社forestfree] 株式会社forestfree（本社：東京都台東区、代表取締役：和栗由美子）が取り扱う、オリーブの葉を原料とした「オリーブ抹茶（※）」を使用した期間限定メニューが、創業1805年の老舗くず餅店・船橋屋にて好評につ...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 16,
+    "score_reason": "千葉:千葉,船橋,千葉県 / ビジネス:本社 / 若手:限定 / 雑談:限定 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 2,
+      "freshness": 5,
+      "smalltalk": 2,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "46333cdd50d4e8c4",
+    "date": "2027-01-01",
+    "source_name": "PR TIMES",
+    "title": "【先行販売決定】 Disney THE MARKET in 伊勢丹新宿店",
+    "url": "https://prtimes.jp/main/html/rd/p/000000119.000016095.html",
+    "published_at": "2027-01-01",
+    "summary": "[株式会社エポック社] 株式会社エポック社（本社：東京都台東区、代表取締役社長：小野田 和央）は、2027年1月3日（日）から1月11日（月・祝）まで開催の「Disney THE MARKET in 伊勢丹新宿店」にて、「ミニコスチャーム -トイ・ストー...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 12,
+    "score_reason": "千葉:千葉,野田,千葉県 / ビジネス:本社 / 新しさ:5/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 5,
+      "smalltalk": 0,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "d1ff3e7bddc94327",
+    "date": "2027-01-01",
+    "source_name": "PR TIMES",
+    "title": "AI検索対策の計測ツールを自社専用にできる「LLMO計測ツール」のテンプレートを提供開始",
+    "url": "https://prtimes.jp/main/html/rd/p/000000079.000155520.html",
+    "published_at": "2026-12-31",
+    "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、AI検索対策に必要なデータをまとめて計測する「LLMO計測ツール」のテンプレートの提供を、2026年12月31日に開始し...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 11,
+    "score_reason": "千葉:千葉,柏,千葉県 / ビジネス:本社 / 新しさ:4/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 2,
+      "young_appeal": 0,
+      "freshness": 4,
+      "smalltalk": 0,
+      "proposal": 0
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  },
+  {
+    "id": "74dd6c17d6f30bdb",
+    "date": "2027-01-01",
+    "source_name": "PR TIMES",
+    "title": "戦争とエボラの中、それでも命を守る。なかよし学園、3年ぶりにコンゴ民主共和国・ゴマへ--REHEMA病院に井戸掘削の資金を贈呈",
+    "url": "https://prtimes.jp/main/html/rd/p/000000189.000166170.html",
+    "published_at": "2026-12-31",
+    "summary": "[特定非営利活動法人なかよし学園プロジェクト] 特定非営利活動法人なかよし学園プロジェクト（代表：中村雄一／千葉県松戸市）は、2026年12月30日、コンゴ民主共和国東部・北キヴ州ゴマを訪問し、2019年から協働する現地NGO「Provide Hope in Action（PHA）」...",
+    "area": "千葉県",
+    "category": "release",
+    "score": 11,
+    "score_reason": "千葉:千葉,松戸,千葉県 / 提案:法人 / 新しさ:4/5",
+    "score_breakdown": {
+      "chiba_relevance": 5,
+      "sales_useful": 0,
+      "young_appeal": 0,
+      "freshness": 4,
+      "smalltalk": 0,
+      "proposal": 2
+    },
+    "excluded": false,
+    "exclude_reason": "",
+    "exclude_matched": [],
+    "used_in_draft": false
+  }
+]
